@@ -4,15 +4,6 @@ A TCP-based IRC server built from scratch in **C++98**, using **non-blocking soc
 
 This project explores network programming, message parsing, connection management, and the design of a text-based communication server.
 
-## Demo
-
-<!--
-Once you have recorded a demo, place it at assets/ft-irc-demo.gif
-and replace this comment with:
-
-![Two clients chatting through the IRC server](assets/ft-irc-demo.gif)
--->
-
 ## Features
 
 - **Non-blocking TCP networking:** listening and client sockets use non-blocking I/O, with `poll()` monitoring read/write events.
