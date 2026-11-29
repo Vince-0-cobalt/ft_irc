@@ -171,12 +171,3 @@ make re      # Rebuild from scratch
 
 This is an educational implementation of a subset of the IRC protocol, **not a production-ready IRC service**. It includes basic capability-negotiation handling but does not implement a complete IRCv3 capability system. TLS, persistent message storage, and server-to-server federation are outside the project's scope.
 
-## Collaboration
-
-Developed as a collaborative programming project.
-
-<!-- Replace with real contributor links and describe only contributions you actually made.
-
-- [@your-username](https://github.com/your-username) — [your contributions]
-- [@teammate](https://github.com/teammate) — [teammate's contributions]
--->
